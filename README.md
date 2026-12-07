@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Yiheng Wu
 
-<!--
-**Yiheng-Wu1122/Yiheng-Wu1122** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+- University of Toronto, St. George
+- Double Major in Statistics and Actuarial Science
+- Expected Graduation: 2028
+- Former Retail Banking Intern at Shanghai Pudong Development Bank
+- Interested in Data Analytics, Statistical Modeling, and Financial Analytics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+- Python
+- R
+- Statistical Analysis
+- Regression Analysis
+- Data Visualization
+- Probability and Statistics
+
+## Currently Learning
+
+- Statistical Modeling
+- Interactive Data Visualization
+
+## Contact
+
+- Email: WilliamWu1122@outlook.com
+- Location: Toronto, Canada
